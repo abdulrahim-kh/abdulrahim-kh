@@ -32,8 +32,14 @@ modern, responsive, and user-friendly web applications.
 
 ## Teechnical Skills
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+<div dir="ltr" style="display:flex; flex-wrap:wrap; justify-content:center; gap:24px; font-size:48px;">
+  <i class="devicon-html5-plain colored" title="HTML"></i>
+  <i class="devicon-css3-plain colored" title="CSS"></i>
+  <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+  <i class="devicon-typescript-plain colored" title="TypeScript"></i>
+  <i class="devicon-react-original colored" title="React"></i>
+  <i class="devicon-tailwindcss-original colored" title="Tailwind CSS"></i>
+</div>
 LINKEDIN: CONNECT
