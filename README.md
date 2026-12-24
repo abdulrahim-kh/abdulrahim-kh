@@ -30,8 +30,6 @@ modern, responsive, and user-friendly web applications.
 - Integrating REST APIs.
 - Focused on clean code and user experience.
 
-## Teechnical Skills
-
 <h2 align="left">Technical Skills</h2>
 
 <p align="left">
