@@ -39,5 +39,4 @@ modern, responsive, and user-friendly web applications.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="48" height="48">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React" width="48" height="48">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48">
-</p
-<p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="48" height="48"> <img src="https://cdn.simpleicons.org/github/8b949e" alt="GitHub" width="48" height="48"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt="Figma" width="48" height="48"> <img src="https://cdn.simpleicons.org/miro/FFD02F" alt="Miro" width="48" height="48"></p>
+
