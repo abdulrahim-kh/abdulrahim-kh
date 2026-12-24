@@ -2,7 +2,7 @@
 
 # Abdulrahim Khalaf
 
-### Frontend Developer
+### Front-end Developer
 
 Building modern and responsive web applications.
 
