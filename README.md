@@ -32,14 +32,11 @@ modern, responsive, and user-friendly web applications.
 
 ## Teechnical Skills
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
-
-<div dir="ltr" style="display:flex; flex-wrap:wrap; justify-content:center; gap:24px; font-size:48px;">
-  <i class="devicon-html5-plain colored" title="HTML"></i>
-  <i class="devicon-css3-plain colored" title="CSS"></i>
-  <i class="devicon-javascript-plain colored" title="JavaScript"></i>
-  <i class="devicon-typescript-plain colored" title="TypeScript"></i>
-  <i class="devicon-react-original colored" title="React"></i>
-  <i class="devicon-tailwindcss-original colored" title="Tailwind CSS"></i>
-</div>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML" title="HTML" width="48" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS" title="CSS" width="48" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="48" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React" width="48" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48">
 LINKEDIN: CONNECT
