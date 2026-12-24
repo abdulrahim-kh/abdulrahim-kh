@@ -8,9 +8,13 @@ Building modern and responsive web applications.
 
 <br/>
 
-<a href="YOUR_LINKEDIN_URL"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"/> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" height="28" alt="LinkedIn Connect"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/abdulrahim-kh"><img src="https://skillicons.dev/icons?i=github" height="28" alt="GitHub"/> <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge" height="28" alt="GitHub Profile"/></a>
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="YOUR_GITHUB_URL">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -18,7 +22,8 @@ Building modern and responsive web applications.
 
 ## About Me
 
-I'm a Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
+I'm a Frontend Developer passionate about building
+modern, responsive, and user-friendly web applications.
 
 - Building interfaces with React.js and TypeScript.
 - Transforming UI/UX designs into reusable components.
@@ -29,6 +34,10 @@ I'm a Frontend Developer passionate about building modern, responsive, and user-
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/bad
-skillicons.dev
+### Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.
+LINKEDIN: CONNECT
