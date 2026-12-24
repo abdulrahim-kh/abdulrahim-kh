@@ -30,7 +30,7 @@ modern, responsive, and user-friendly web applications.
 - Integrating REST APIs.
 - Focused on clean code and user experience.
 
-## Tech Stack
+## Teechnical Skills
 
 ### Frontend
 
